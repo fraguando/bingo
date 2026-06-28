@@ -1,0 +1,53 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3rem);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.1;
+}
+
+.statLabel {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(233, 240, 255, 0.55);
+}
+
+.statValue {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.statTotal {
+  font-size: 0.55em;
+  color: rgba(233, 240, 255, 0.45);
+}
+
+.reset {
+  margin-left: auto;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(233, 240, 255, 0.85);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.reset:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.reset:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}

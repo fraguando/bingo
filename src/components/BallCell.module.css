@@ -1,0 +1,10 @@
+.cell,
+.placeholder {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.placeholder {
+  /* keeps the grid from reflowing while the ball is on stage */
+  visibility: hidden;
+}

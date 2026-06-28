@@ -1,0 +1,33 @@
+:root {
+  /* theme — change these to re-skin the whole app */
+  --accent: #ffce4f;
+  --ball-hi: #ff5e7e;
+  --ball-lo: #c81d4a;
+  --ball-text: #fff7fa;
+
+  color-scheme: dark;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100dvh;
+}
+
+body {
+  color: #e9f0ff;
+  background:
+    radial-gradient(circle at 20% 0%, #1b2440, #0a0e1c 60%),
+    #0a0e1c;
+}
+
+button {
+  font-family: inherit;
+}

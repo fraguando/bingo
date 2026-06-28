@@ -1,0 +1,8 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 1fr);
+  gap: clamp(0.25rem, 0.9vw, 0.7rem);
+  width: 100%;
+  max-width: min(96vw, 1100px);
+  margin: 0 auto;
+}
